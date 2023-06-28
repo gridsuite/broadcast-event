@@ -1,7 +1,6 @@
 # Broadcast event
 
 Github Action to broadcast an event to all other unarchived repositories using repository dispatch event.
-Pushing some modifications to main branch will automatically update gridsuite broadcast events.
 
 ## Inputs
 
