@@ -1,6 +1,6 @@
 # Broadcast event
 
-Github Action to broadcast an event to all other repositories using repository dispatch event.
+Github Action to broadcast an event to all other unarchived repositories using repository dispatch event.
 
 ## Inputs
 
@@ -38,6 +38,21 @@ on:
 
 jobs:
 ```
+
+## Build
+
+This project results from the following github documentation : 
+https://docs.github.com/en/actions/creating-actions/creating-a-javascript-action#commit-tag-and-push-your-action-to-github
+
+To compile this project type 
+
+```
+npm i -g @vercel/ncc
+ncc build index.js
+```
+
+Then commit **app.yml** and **dist/index.js** files
+
 ## License
 
 [Apache 2.0](https://github.com/gridsuite/broadcast-event/blob/main/LICENSE)
